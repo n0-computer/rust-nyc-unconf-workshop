@@ -27,6 +27,12 @@ cargo run --example echo
 cargo run -p framed-messages
 ```
 
+## 3. Using existing protocols: live browser chat
+
+[browser-chat](https://github.com/n0-computer/iroh-examples/tree/main/browser-chat) is a chat app built on [`iroh-gossip`](https://github.com/n0-computer/iroh-gossip) that runs in the browser and on the command line.
+
+**[Try the live browser chat](https://n0-computer.github.io/iroh-examples/main/browser-chat/index.html)**
+
 ## Where this code comes from
 
 - `examples/echo.rs` is the [echo example from iroh](https://github.com/n0-computer/iroh/blob/main/iroh/examples/echo.rs).
